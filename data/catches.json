@@ -502,5 +502,25 @@
   },
   "photo": "mww2eic9c6uvxp.jpg",
   "created": "2026-11-25T11:53:18.681Z"
+ },
+ {
+  "id": "mxbt05owmdi3ue",
+  "date": "2026-12-06",
+  "time": "12:00",
+  "species": "Chub",
+  "weight": "4lb 5oz",
+  "lb": 4,
+  "oz": 5,
+  "plus": false,
+  "weight_lb": 4.313,
+  "lat": 52.8520141,
+  "lon": -1.6285344,
+  "spot": "",
+  "bait": "Luncheon meat",
+  "method": "Ledger",
+  "notes": "",
+  "conditions": null,
+  "photo": "",
+  "created": "2026-12-06T12:14:31.376Z"
  }
 ]
