@@ -526,11 +526,11 @@
    "level_trend": "steady",
    "level_vs_normal": "normal",
    "flow_m3s": null,
-   "air_temp_c": 9.5,
+   "air_temp_c": 9.4,
    "pressure_hpa": 1041,
    "pressure_change_24h": 6.3,
-   "wind_kmh": 4.9,
-   "wind_from": "SE",
+   "wind_kmh": 4.7,
+   "wind_from": "E",
    "cloud_pct": 100,
    "rain_24h_mm": 0,
    "rain_72h_mm": 1,
@@ -540,7 +540,7 @@
    "moon_pct": 10,
    "moon_phase": "waning",
    "data_note": "Recent: figures may be revised slightly",
-   "added": "2026-12-06"
+   "added": "2026-12-13"
   },
   "photo": "mxbt15e43iw0os.jpg",
   "created": "2026-12-06T12:14:31.376Z"
